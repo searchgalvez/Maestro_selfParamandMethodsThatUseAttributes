@@ -1,0 +1,27 @@
+class Player:
+    def describe(self):
+        return self.name + " is level " + self.level + "!"
+
+sergio = Player()
+sergio.name = "Sergio"
+sergio.level = "100"
+
+print(sergio.describe())
+
+sergio.level = "101"
+print(sergio.describe())
+
+--------------------------------------------
+
+class Book:
+    def describe(self):
+        return self.title + " by " + self.author
+
+bible = Book()
+bible.title = "Bible"
+bible.author = "Jesus"
+
+print(bible.describe())
+
+bible.title = "The Holy Bible"
+print(bible.describe())
